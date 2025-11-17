@@ -1,0 +1,16 @@
+#File extensions
+*.4pwcfg
+*.4pwdb
+*.4pwvs
+*.42?
+*.log
+.DS_Store
+*.4pdb
+.gst
+*.sch
+
+#Directories
+bin/
+build/
+com/
+data/

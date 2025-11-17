@@ -1,0 +1,1196 @@
+[
+    {
+        "firstName": "Emma",
+        "lastName": "Johnson",
+        "favoriteColors": [
+            "Blue",
+            "Green"
+        ],
+        "favoriteFoods": [
+            "Pizza",
+            "Sushi",
+            "Tacos"
+        ]
+    },
+    {
+        "firstName": "Liam",
+        "lastName": "Smith",
+        "favoriteColors": [
+            "Red"
+        ],
+        "favoriteFoods": [
+            "Burgers",
+            "Pasta"
+        ]
+    },
+    {
+        "firstName": "Olivia",
+        "lastName": "Williams",
+        "favoriteColors": [
+            "Purple",
+            "Pink",
+            "Yellow"
+        ],
+        "favoriteFoods": [
+            "Ice Cream"
+        ]
+    },
+    {
+        "firstName": "Noah",
+        "lastName": "Brown",
+        "favoriteColors": [
+            "Black",
+            "Gray"
+        ],
+        "favoriteFoods": [
+            "Steak",
+            "Lobster"
+        ]
+    },
+    {
+        "firstName": "Ava",
+        "lastName": "Jones",
+        "favoriteColors": [
+            "Teal"
+        ],
+        "favoriteFoods": [
+            "Salad",
+            "Grilled Chicken",
+            "Smoothies"
+        ]
+    },
+    {
+        "firstName": "Ethan",
+        "lastName": "Garcia",
+        "favoriteColors": [
+            "Orange",
+            "Red"
+        ],
+        "favoriteFoods": [
+            "Tacos",
+            "Burritos"
+        ]
+    },
+    {
+        "firstName": "Sophia",
+        "lastName": "Martinez",
+        "favoriteColors": [
+            "Lavender",
+            "White"
+        ],
+        "favoriteFoods": [
+            "Chocolate",
+            "Strawberries",
+            "Milk"
+        ]
+    },
+    {
+        "firstName": "Mason",
+        "lastName": "Rodriguez",
+        "favoriteColors": [
+            "Green"
+        ],
+        "favoriteFoods": [
+            "BBQ Ribs"
+        ]
+    },
+    {
+        "firstName": "Isabella",
+        "lastName": "Hernandez",
+        "favoriteColors": [
+            "Pink",
+            "Silver"
+        ],
+        "favoriteFoods": [
+            "Cupcakes",
+            "Macarons",
+            "Tea"
+        ]
+    },
+    {
+        "firstName": "William",
+        "lastName": "Lopez",
+        "favoriteColors": [
+            "Navy Blue",
+            "Burgundy"
+        ],
+        "favoriteFoods": [
+            "Prime Rib",
+            "Mashed Potatoes"
+        ]
+    },
+    {
+        "firstName": "Mia",
+        "lastName": "Gonzalez",
+        "favoriteColors": [
+            "Coral"
+        ],
+        "favoriteFoods": [
+            "Shrimp",
+            "Ceviche",
+            "Guacamole"
+        ]
+    },
+    {
+        "firstName": "James",
+        "lastName": "Wilson",
+        "favoriteColors": [
+            "Forest Green",
+            "Brown"
+        ],
+        "favoriteFoods": [
+            "Venison",
+            "Wild Rice"
+        ]
+    },
+    {
+        "firstName": "Charlotte",
+        "lastName": "Anderson",
+        "favoriteColors": [
+            "Rose",
+            "Cream",
+            "Peach"
+        ],
+        "favoriteFoods": [
+            "Salmon"
+        ]
+    },
+    {
+        "firstName": "Benjamin",
+        "lastName": "Thomas",
+        "favoriteColors": [
+            "Blue"
+        ],
+        "favoriteFoods": [
+            "Hot Dogs",
+            "Nachos",
+            "Beer"
+        ]
+    },
+    {
+        "firstName": "Amelia",
+        "lastName": "Taylor",
+        "favoriteColors": [
+            "Mint Green",
+            "Baby Blue"
+        ],
+        "favoriteFoods": [
+            "Yogurt",
+            "Granola"
+        ]
+    },
+    {
+        "firstName": "Lucas",
+        "lastName": "Moore",
+        "favoriteColors": [
+            "Charcoal",
+            "Black"
+        ],
+        "favoriteFoods": [
+            "Wings",
+            "Fries",
+            "Pizza"
+        ]
+    },
+    {
+        "firstName": "Harper",
+        "lastName": "Jackson",
+        "favoriteColors": [
+            "Yellow",
+            "Orange"
+        ],
+        "favoriteFoods": [
+            "Pancakes"
+        ]
+    },
+    {
+        "firstName": "Henry",
+        "lastName": "Martin",
+        "favoriteColors": [
+            "Maroon",
+            "Gold",
+            "White"
+        ],
+        "favoriteFoods": [
+            "Chili",
+            "Cornbread"
+        ]
+    },
+    {
+        "firstName": "Evelyn",
+        "lastName": "Lee",
+        "favoriteColors": [
+            "Turquoise"
+        ],
+        "favoriteFoods": [
+            "Pad Thai",
+            "Spring Rolls"
+        ]
+    },
+    {
+        "firstName": "Alexander",
+        "lastName": "Perez",
+        "favoriteColors": [
+            "Red",
+            "Black"
+        ],
+        "favoriteFoods": [
+            "Enchiladas",
+            "Tamales",
+            "Salsa"
+        ]
+    },
+    {
+        "firstName": "Abigail",
+        "lastName": "Thompson",
+        "favoriteColors": [
+            "Lilac",
+            "Ivory"
+        ],
+        "favoriteFoods": [
+            "Quiche"
+        ]
+    },
+    {
+        "firstName": "Michael",
+        "lastName": "White",
+        "favoriteColors": [
+            "Dark Blue"
+        ],
+        "favoriteFoods": [
+            "Clam Chowder",
+            "Oysters"
+        ]
+    },
+    {
+        "firstName": "Emily",
+        "lastName": "Harris",
+        "favoriteColors": [
+            "Sage Green",
+            "Tan",
+            "Beige"
+        ],
+        "favoriteFoods": [
+            "Hummus",
+            "Falafel"
+        ]
+    },
+    {
+        "firstName": "Daniel",
+        "lastName": "Sanchez",
+        "favoriteColors": [
+            "Crimson"
+        ],
+        "favoriteFoods": [
+            "Paella",
+            "Churros",
+            "Gazpacho"
+        ]
+    },
+    {
+        "firstName": "Elizabeth",
+        "lastName": "Clark",
+        "favoriteColors": [
+            "Periwinkle",
+            "Mauve"
+        ],
+        "favoriteFoods": [
+            "Croissants",
+            "Brie"
+        ]
+    },
+    {
+        "firstName": "Matthew",
+        "lastName": "Ramirez",
+        "favoriteColors": [
+            "Kelly Green"
+        ],
+        "favoriteFoods": [
+            "Corned Beef"
+        ]
+    },
+    {
+        "firstName": "Sofia",
+        "lastName": "Lewis",
+        "favoriteColors": [
+            "Magenta",
+            "Purple"
+        ],
+        "favoriteFoods": [
+            "Sushi",
+            "Ramen",
+            "Mochi"
+        ]
+    },
+    {
+        "firstName": "Joseph",
+        "lastName": "Robinson",
+        "favoriteColors": [
+            "Steel Blue",
+            "Silver",
+            "Gray"
+        ],
+        "favoriteFoods": [
+            "Tuna Steak"
+        ]
+    },
+    {
+        "firstName": "Avery",
+        "lastName": "Walker",
+        "favoriteColors": [
+            "Aqua"
+        ],
+        "favoriteFoods": [
+            "Poke Bowl",
+            "Coconut Shrimp"
+        ]
+    },
+    {
+        "firstName": "David",
+        "lastName": "Young",
+        "favoriteColors": [
+            "Olive",
+            "Khaki"
+        ],
+        "favoriteFoods": [
+            "Beef Stew",
+            "Pot Roast"
+        ]
+    },
+    {
+        "firstName": "Ella",
+        "lastName": "Allen",
+        "favoriteColors": [
+            "Blush Pink",
+            "Yellow"
+        ],
+        "favoriteFoods": [
+            "Tiramisu",
+            "Gelato",
+            "Bruschetta"
+        ]
+    },
+    {
+        "firstName": "Jackson",
+        "lastName": "King",
+        "favoriteColors": [
+            "Hunter Green",
+            "Tan"
+        ],
+        "favoriteFoods": [
+            "Jerky"
+        ]
+    },
+    {
+        "firstName": "Scarlett",
+        "lastName": "Wright",
+        "favoriteColors": [
+            "Scarlet",
+            "Gold"
+        ],
+        "favoriteFoods": [
+            "Lobster Mac and Cheese",
+            "Crab Cakes"
+        ]
+    },
+    {
+        "firstName": "Sebastian",
+        "lastName": "Scott",
+        "favoriteColors": [
+            "Indigo"
+        ],
+        "favoriteFoods": [
+            "Fish and Chips",
+            "Bangers and Mash",
+            "Shepherd's Pie"
+        ]
+    },
+    {
+        "firstName": "Victoria",
+        "lastName": "Torres",
+        "favoriteColors": [
+            "Royal Blue",
+            "White",
+            "Silver"
+        ],
+        "favoriteFoods": [
+            "Caviar"
+        ]
+    },
+    {
+        "firstName": "Jack",
+        "lastName": "Nguyen",
+        "favoriteColors": [
+            "Neon Green"
+        ],
+        "favoriteFoods": [
+            "Pho",
+            "Banh Mi"
+        ]
+    },
+    {
+        "firstName": "Grace",
+        "lastName": "Hill",
+        "favoriteColors": [
+            "Powder Blue",
+            "Champagne"
+        ],
+        "favoriteFoods": [
+            "Scones",
+            "Clotted Cream",
+            "Earl Grey Tea"
+        ]
+    },
+    {
+        "firstName": "Owen",
+        "lastName": "Flores",
+        "favoriteColors": [
+            "Rust"
+        ],
+        "favoriteFoods": [
+            "Carnitas",
+            "Quesadillas"
+        ]
+    },
+    {
+        "firstName": "Chloe",
+        "lastName": "Green",
+        "favoriteColors": [
+            "Emerald",
+            "Jade"
+        ],
+        "favoriteFoods": [
+            "Avocado Toast"
+        ]
+    },
+    {
+        "firstName": "Wyatt",
+        "lastName": "Adams",
+        "favoriteColors": [
+            "Burnt Orange",
+            "Brown",
+            "Tan"
+        ],
+        "favoriteFoods": [
+            "Brisket",
+            "Coleslaw"
+        ]
+    },
+    {
+        "firstName": "Zoey",
+        "lastName": "Nelson",
+        "favoriteColors": [
+            "Hot Pink"
+        ],
+        "favoriteFoods": [
+            "Frozen Yogurt",
+            "Acai Bowl"
+        ]
+    },
+    {
+        "firstName": "Ryan",
+        "lastName": "Baker",
+        "favoriteColors": [
+            "Navy",
+            "Red"
+        ],
+        "favoriteFoods": [
+            "Chicken Wings",
+            "Pretzels"
+        ]
+    },
+    {
+        "firstName": "Hannah",
+        "lastName": "Hall",
+        "favoriteColors": [
+            "Lemon Yellow"
+        ],
+        "favoriteFoods": [
+            "Lemon Bars",
+            "Key Lime Pie",
+            "Cheesecake"
+        ]
+    },
+    {
+        "firstName": "Nathan",
+        "lastName": "Rivera",
+        "favoriteColors": [
+            "Teal",
+            "Aquamarine"
+        ],
+        "favoriteFoods": [
+            "Grilled Salmon",
+            "Asparagus"
+        ]
+    },
+    {
+        "firstName": "Lily",
+        "lastName": "Campbell",
+        "favoriteColors": [
+            "Sky Blue",
+            "Mint"
+        ],
+        "favoriteFoods": [
+            "Caesar Salad"
+        ]
+    },
+    {
+        "firstName": "Isaiah",
+        "lastName": "Mitchell",
+        "favoriteColors": [
+            "Burgundy"
+        ],
+        "favoriteFoods": [
+            "Lamb Chops",
+            "Couscous",
+            "Baklava"
+        ]
+    },
+    {
+        "firstName": "Zoe",
+        "lastName": "Carter",
+        "favoriteColors": [
+            "Fuchsia",
+            "Neon Pink",
+            "Purple"
+        ],
+        "favoriteFoods": [
+            "Cotton Candy",
+            "Donuts"
+        ]
+    },
+    {
+        "firstName": "Samuel",
+        "lastName": "Roberts",
+        "favoriteColors": [
+            "Cobalt Blue"
+        ],
+        "favoriteFoods": [
+            "Fried Chicken"
+        ]
+    },
+    {
+        "firstName": "Nora",
+        "lastName": "Gomez",
+        "favoriteColors": [
+            "Apricot",
+            "Peach"
+        ],
+        "favoriteFoods": [
+            "Peach Cobbler",
+            "Apple Pie"
+        ]
+    },
+    {
+        "firstName": "Christian",
+        "lastName": "Phillips",
+        "favoriteColors": [
+            "Forest Green",
+            "Gold",
+            "Maroon"
+        ],
+        "favoriteFoods": [
+            "Venison Sausage"
+        ]
+    },
+    {
+        "firstName": "Penelope",
+        "lastName": "Evans",
+        "favoriteColors": [
+            "Rose Gold"
+        ],
+        "favoriteFoods": [
+            "Champagne",
+            "Oysters",
+            "Caviar"
+        ]
+    },
+    {
+        "firstName": "Andrew",
+        "lastName": "Turner",
+        "favoriteColors": [
+            "Slate Gray",
+            "Black"
+        ],
+        "favoriteFoods": [
+            "Sashimi",
+            "Edamame"
+        ]
+    },
+    {
+        "firstName": "Layla",
+        "lastName": "Diaz",
+        "favoriteColors": [
+            "Violet"
+        ],
+        "favoriteFoods": [
+            "Tres Leches Cake",
+            "Flan",
+            "Arroz Con Leche"
+        ]
+    },
+    {
+        "firstName": "Joshua",
+        "lastName": "Parker",
+        "favoriteColors": [
+            "Electric Blue",
+            "Lime Green"
+        ],
+        "favoriteFoods": [
+            "Energy Drinks",
+            "Protein Bars"
+        ]
+    },
+    {
+        "firstName": "Aria",
+        "lastName": "Cruz",
+        "favoriteColors": [
+            "Plum"
+        ],
+        "favoriteFoods": [
+            "Grape Leaves",
+            "Spanakopita"
+        ]
+    },
+    {
+        "firstName": "Christopher",
+        "lastName": "Edwards",
+        "favoriteColors": [
+            "Cardinal Red",
+            "White"
+        ],
+        "favoriteFoods": [
+            "Lasagna",
+            "Garlic Bread",
+            "Tiramisu"
+        ]
+    },
+    {
+        "firstName": "Camila",
+        "lastName": "Collins",
+        "favoriteColors": [
+            "Mustard Yellow",
+            "Olive Green"
+        ],
+        "favoriteFoods": [
+            "Falafel Wrap"
+        ]
+    },
+    {
+        "firstName": "Dylan",
+        "lastName": "Stewart",
+        "favoriteColors": [
+            "Ash Gray"
+        ],
+        "favoriteFoods": [
+            "Smoked Salmon",
+            "Bagels",
+            "Cream Cheese"
+        ]
+    },
+    {
+        "firstName": "Aurora",
+        "lastName": "Morris",
+        "favoriteColors": [
+            "Rainbow",
+            "Pastel Pink",
+            "Baby Blue"
+        ],
+        "favoriteFoods": [
+            "Unicorn Cake"
+        ]
+    },
+    {
+        "firstName": "Luke",
+        "lastName": "Morales",
+        "favoriteColors": [
+            "Amber"
+        ],
+        "favoriteFoods": [
+            "Honey Glazed Ham",
+            "Sweet Potato Casserole"
+        ]
+    },
+    {
+        "firstName": "Stella",
+        "lastName": "Murphy",
+        "favoriteColors": [
+            "Champagne Gold",
+            "Ivory"
+        ],
+        "favoriteFoods": [
+            "Lobster Bisque",
+            "Filet Mignon"
+        ]
+    },
+    {
+        "firstName": "Gabriel",
+        "lastName": "Cook",
+        "favoriteColors": [
+            "Pine Green",
+            "Brown"
+        ],
+        "favoriteFoods": [
+            "Venison Steak"
+        ]
+    },
+    {
+        "firstName": "Ellie",
+        "lastName": "Rogers",
+        "favoriteColors": [
+            "Seafoam Green"
+        ],
+        "favoriteFoods": [
+            "Caprese Salad",
+            "Pesto Pasta",
+            "Minestrone"
+        ]
+    },
+    {
+        "firstName": "Anthony",
+        "lastName": "Morgan",
+        "favoriteColors": [
+            "Jet Black",
+            "Chrome Silver"
+        ],
+        "favoriteFoods": [
+            "Espresso",
+            "Dark Chocolate"
+        ]
+    },
+    {
+        "firstName": "Hazel",
+        "lastName": "Peterson",
+        "favoriteColors": [
+            "Hazel Brown",
+            "Copper"
+        ],
+        "favoriteFoods": [
+            "Pumpkin Pie",
+            "Pecan Pie",
+            "Apple Cider"
+        ]
+    },
+    {
+        "firstName": "Jaxon",
+        "lastName": "Cooper",
+        "favoriteColors": [
+            "Neon Orange",
+            "Black"
+        ],
+        "favoriteFoods": [
+            "Buffalo Wings"
+        ]
+    },
+    {
+        "firstName": "Violet",
+        "lastName": "Bailey",
+        "favoriteColors": [
+            "Violet",
+            "Lavender",
+            "Periwinkle"
+        ],
+        "favoriteFoods": [
+            "Lavender Lemonade",
+            "Blueberry Scones"
+        ]
+    },
+    {
+        "firstName": "Lincoln",
+        "lastName": "Reed",
+        "favoriteColors": [
+            "Copper"
+        ],
+        "favoriteFoods": [
+            "Pulled Pork",
+            "Mac and Cheese"
+        ]
+    },
+    {
+        "firstName": "Savannah",
+        "lastName": "Kelly",
+        "favoriteColors": [
+            "Peach",
+            "Mint Green"
+        ],
+        "favoriteFoods": [
+            "Sweet Tea",
+            "Fried Green Tomatoes",
+            "Shrimp and Grits"
+        ]
+    },
+    {
+        "firstName": "Levi",
+        "lastName": "Howard",
+        "favoriteColors": [
+            "Denim Blue"
+        ],
+        "favoriteFoods": [
+            "Steak Fajitas",
+            "Loaded Baked Potato"
+        ]
+    },
+    {
+        "firstName": "Claire",
+        "lastName": "Ramos",
+        "favoriteColors": [
+            "Pearl White",
+            "Soft Pink"
+        ],
+        "favoriteFoods": [
+            "Macarons"
+        ]
+    },
+    {
+        "firstName": "Maverick",
+        "lastName": "Kim",
+        "favoriteColors": [
+            "Gunmetal",
+            "Orange",
+            "Black"
+        ],
+        "favoriteFoods": [
+            "Korean BBQ",
+            "Kimchi"
+        ]
+    },
+    {
+        "firstName": "Lucy",
+        "lastName": "Cox",
+        "favoriteColors": [
+            "Cherry Red"
+        ],
+        "favoriteFoods": [
+            "Cherry Pie",
+            "Cherry Cheesecake"
+        ]
+    },
+    {
+        "firstName": "Grayson",
+        "lastName": "Ward",
+        "favoriteColors": [
+            "Gray",
+            "White"
+        ],
+        "favoriteFoods": [
+            "Grilled Cheese",
+            "Tomato Soup"
+        ]
+    },
+    {
+        "firstName": "Anna",
+        "lastName": "Richardson",
+        "favoriteColors": [
+            "Cornflower Blue",
+            "Buttercup Yellow"
+        ],
+        "favoriteFoods": [
+            "Swedish Meatballs",
+            "Lingonberry Jam",
+            "Cardamom Buns"
+        ]
+    },
+    {
+        "firstName": "Asher",
+        "lastName": "Watson",
+        "favoriteColors": [
+            "Burnt Sienna"
+        ],
+        "favoriteFoods": [
+            "S'mores",
+            "Campfire Hot Dogs"
+        ]
+    },
+    {
+        "firstName": "Elena",
+        "lastName": "Brooks",
+        "favoriteColors": [
+            "Ruby Red",
+            "Sapphire Blue"
+        ],
+        "favoriteFoods": [
+            "Caviar",
+            "Lobster"
+        ]
+    },
+    {
+        "firstName": "Mateo",
+        "lastName": "Chavez",
+        "favoriteColors": [
+            "Terracotta",
+            "Sand"
+        ],
+        "favoriteFoods": [
+            "Tacos Al Pastor",
+            "Elote"
+        ]
+    },
+    {
+        "firstName": "Madelyn",
+        "lastName": "Wood",
+        "favoriteColors": [
+            "Mahogany",
+            "Walnut Brown"
+        ],
+        "favoriteFoods": [
+            "Chocolate Cake",
+            "Brownies",
+            "Hot Chocolate"
+        ]
+    },
+    {
+        "firstName": "Miles",
+        "lastName": "James",
+        "favoriteColors": [
+            "Midnight Blue"
+        ],
+        "favoriteFoods": [
+            "Blueberry Pancakes",
+            "Maple Syrup"
+        ]
+    },
+    {
+        "firstName": "Aaliyah",
+        "lastName": "Bennett",
+        "favoriteColors": [
+            "Gold",
+            "Cream",
+            "Burgundy"
+        ],
+        "favoriteFoods": [
+            "Beef Wellington"
+        ]
+    },
+    {
+        "firstName": "Ezra",
+        "lastName": "Gray",
+        "favoriteColors": [
+            "Slate"
+        ],
+        "favoriteFoods": [
+            "Pastrami Sandwich",
+            "Pickles"
+        ]
+    },
+    {
+        "firstName": "Skylar",
+        "lastName": "Mendoza",
+        "favoriteColors": [
+            "Sky Blue",
+            "Cloud White"
+        ],
+        "favoriteFoods": [
+            "Angel Food Cake",
+            "Whipped Cream",
+            "Berries"
+        ]
+    },
+    {
+        "firstName": "Adrian",
+        "lastName": "Ruiz",
+        "favoriteColors": [
+            "Olive Drab",
+            "Camo Green"
+        ],
+        "favoriteFoods": [
+            "MREs"
+        ]
+    },
+    {
+        "firstName": "Paisley",
+        "lastName": "Hughes",
+        "favoriteColors": [
+            "Dusty Rose",
+            "Sage"
+        ],
+        "favoriteFoods": [
+            "Rose Water Cake",
+            "Pistachio Ice Cream"
+        ]
+    },
+    {
+        "firstName": "Colton",
+        "lastName": "Flores",
+        "favoriteColors": [
+            "Saddle Brown",
+            "Wheat"
+        ],
+        "favoriteFoods": [
+            "Beef Jerky",
+            "Trail Mix",
+            "Beef Brisket"
+        ]
+    },
+    {
+        "firstName": "Bella",
+        "lastName": "Washington",
+        "favoriteColors": [
+            "Raspberry",
+            "Pink Lemonade"
+        ],
+        "favoriteFoods": [
+            "Raspberry Sorbet"
+        ]
+    },
+    {
+        "firstName": "Carson",
+        "lastName": "Butler",
+        "favoriteColors": [
+            "Desert Tan",
+            "Cactus Green"
+        ],
+        "favoriteFoods": [
+            "Chili Con Carne",
+            "Tortilla Chips"
+        ]
+    },
+    {
+        "firstName": "Natalie",
+        "lastName": "Simmons",
+        "favoriteColors": [
+            "Tiffany Blue"
+        ],
+        "favoriteFoods": [
+            "Eggs Benedict",
+            "Mimosas",
+            "Crepes"
+        ]
+    },
+    {
+        "firstName": "Easton",
+        "lastName": "Foster",
+        "favoriteColors": [
+            "Racing Red",
+            "Carbon Black",
+            "Chrome"
+        ],
+        "favoriteFoods": [
+            "Red Bull"
+        ]
+    },
+    {
+        "firstName": "Audrey",
+        "lastName": "Gonzales",
+        "favoriteColors": [
+            "Ballet Pink",
+            "White"
+        ],
+        "favoriteFoods": [
+            "Petit Fours",
+            "Finger Sandwiches",
+            "Tea Cakes"
+        ]
+    },
+    {
+        "firstName": "Hudson",
+        "lastName": "Bryant",
+        "favoriteColors": [
+            "River Blue",
+            "Stone Gray"
+        ],
+        "favoriteFoods": [
+            "Trout",
+            "Catfish",
+            "Hushpuppies"
+        ]
+    },
+    {
+        "firstName": "Maya",
+        "lastName": "Alexander",
+        "favoriteColors": [
+            "Saffron",
+            "Turmeric Yellow",
+            "Chili Red"
+        ],
+        "favoriteFoods": [
+            "Butter Chicken",
+            "Naan"
+        ]
+    },
+    {
+        "firstName": "Elias",
+        "lastName": "Russell",
+        "favoriteColors": [
+            "Moss Green"
+        ],
+        "favoriteFoods": [
+            "Mushroom Risotto",
+            "Truffle Oil Fries"
+        ]
+    },
+    {
+        "firstName": "Naomi",
+        "lastName": "Griffin",
+        "favoriteColors": [
+            "Honey Gold",
+            "Warm Beige"
+        ],
+        "favoriteFoods": [
+            "Honey Glazed Chicken",
+            "Honeycomb",
+            "Baklava"
+        ]
+    },
+    {
+        "firstName": "Jameson",
+        "lastName": "Hayes",
+        "favoriteColors": [
+            "Whiskey Amber",
+            "Oak Brown"
+        ],
+        "favoriteFoods": [
+            "Whiskey",
+            "Aged Cheese",
+            "Smoked Meats"
+        ]
+    },
+    {
+        "firstName": "Brooklyn",
+        "lastName": "Myers",
+        "favoriteColors": [
+            "Urban Gray",
+            "Brick Red"
+        ],
+        "favoriteFoods": [
+            "New York Style Pizza",
+            "Bagels",
+            "Cheesecake"
+        ]
+    },
+    {
+        "firstName": "Roman",
+        "lastName": "Ford",
+        "favoriteColors": [
+            "Imperial Purple",
+            "Gold Leaf"
+        ],
+        "favoriteFoods": [
+            "Carbonara",
+            "Cacio e Pepe"
+        ]
+    },
+    {
+        "firstName": "Kennedy",
+        "lastName": "Wells",
+        "favoriteColors": [
+            "Emerald Isle",
+            "Clover Green",
+            "Cream"
+        ],
+        "favoriteFoods": [
+            "Irish Stew"
+        ]
+    },
+    {
+        "firstName": "Ralph",
+        "lastName": "Mouth",
+        "favoriteColors": [
+            "Black",
+            "Orange"
+        ],
+        "favoriteFoods": [
+            "Pizza",
+            " Pretzels"
+        ]
+    }
+]

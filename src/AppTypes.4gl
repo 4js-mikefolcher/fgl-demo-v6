@@ -1,0 +1,4 @@
+PUBLIC TYPE TAppInfoRec RECORD
+   appName STRING,
+   appIcon STRING
+END RECORD

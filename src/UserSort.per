@@ -1,0 +1,39 @@
+LAYOUT (TEXT="Sort via Code", STYLE="dialog")
+   VBOX
+      GROUP (TEXT="Select the Sort Order")
+         TABLE
+{
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+[col001                       ][col2 ][col3 ]
+}
+         END --TABLE
+      END --GROUP
+   END --VBOX
+END --LAYOUT
+
+ATTRIBUTES
+
+   EDIT col001 = formonly.coltitle, SCROLL, TITLE="Column Title";
+   PHANTOM formonly.colname;
+   IMAGE col2 = formonly.select_image, ACTION=select, TITLE="Sort";
+   IMAGE col3 = formonly.direction_image, ACTION=direction, TITLE="ASC/DESC";
+
+END --ATTRIBUTES
+
+INSTRUCTIONS
+
+   SCREEN RECORD s_table(formonly.coltitle THRU formonly.direction_image);
+
+END --INSTRUCTIONS
+

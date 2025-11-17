@@ -1,0 +1,43 @@
+TOOLBAR
+        AUTOITEMS (CONTENT=ACTIONS)
+END --TOOLBAR
+
+LAYOUT (TEXT="Phone Demo Form", STYLE="main2")
+   VBOX
+      GROUP (TEXT="Contact List")
+         TABLE
+{
+[col001          |col002               |col003        |col004            |col005         |col006|col007]
+[col001          |col002               |col003        |col004            |col005         |col006|col007]
+[col001          |col002               |col003        |col004            |col005         |col006|col007]
+[col001          |col002               |col003        |col004            |col005         |col006|col007]
+[col001          |col002               |col003        |col004            |col005         |col006|col007]
+[col001          |col002               |col003        |col004            |col005         |col006|col007]
+[col001          |col002               |col003        |col004            |col005         |col006|col007]
+[col001          |col002               |col003        |col004            |col005         |col006|col007]
+[col001          |col002               |col003        |col004            |col005         |col006|col007]
+[col001          |col002               |col003        |col004            |col005         |col006|col007]
+}
+         END --TABLE
+      END --GROUP
+   END --VBOX
+END --LAYOUT
+
+ATTRIBUTES
+
+   -- Table Columns --
+   EDIT col001 = formonly.firstName, SCROLL, TITLE="First Name";
+   EDIT col002 = formonly.lastName, SCROLL, TITLE="Last Name";
+   DATEEDIT col003 = formonly.birthDate TYPE DATE, TITLE="Birth Date";
+   EDIT col004 = formonly.emailAddress, SCROLL, TITLE="Email Address";
+   EDIT col005 = formonly.phoneNumber, STYLE="phone", SCROLL, TITLE="Phone Number";
+   IMAGE col006 = formonly.edit_image, ACTION=edit; #, IMAGE="fa-edit";
+   IMAGE col007 = formonly.open_image, ACTION=open; #, IMAGE="fa-external-link";
+
+END --ATTRIBUTES
+
+INSTRUCTIONS
+
+   SCREEN RECORD s_table (formonly.firstName THRU formonly.open_image);
+
+END --INSTRUCTIONS

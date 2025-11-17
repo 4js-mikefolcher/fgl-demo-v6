@@ -1,0 +1,38 @@
+TOOLBAR
+   AUTOITEMS (CONTENT=ACTIONS)
+END --TOOLBAR
+LAYOUT
+   HBOX
+      GRID
+{
+<g "Current Form Information"                         >
+ ["Form Count: "][fld000]
+ ["Form Node XML"                                    ]
+ [fld001                                             ]
+ [                                                   ]
+ [                                                   ]
+ [                                                   ]
+ [                                                   ]
+ [                                                   ]
+ [                                                   ]
+
+}
+      END --GRID
+      GRID
+{
+<g "New Form"                                         >
+ [fld002                                              ]
+ [               ::btn001  ::                         ]
+}
+      END --GRID
+   END --VBOX
+END --LAYOUT
+
+ATTRIBUTES
+
+   EDIT fld000 = formonly.formCount TYPE INTEGER, NOENTRY;
+   TEXTEDIT fld001 = formonly.formXML TYPE VARCHAR, NOENTRY, STRETCH=Y;
+   CHECKBOX fld002 = formonly.formStyle, VALUECHECKED="dialog", VALUEUNCHECKED="main2", NOT NULL, TITLE="Use Dialog Style?";
+   BUTTON btn001 : open, TEXT="Open New Window";
+
+END --ATTRIBUTES

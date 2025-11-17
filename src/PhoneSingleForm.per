@@ -1,0 +1,32 @@
+LAYOUT(TEXT="Contact", STYLE="dialog")
+   VBOX
+      GROUP (TEXT="Current Contact")
+         GRID
+{
+["First Name: "   ][fld001                        ]
+["Last Name: "    ][fld002                        ]
+["Birth Date: "   ][fld003      ]
+["Email Address: "][fld004                        ]
+["Phone Number: " ][fld005             ]
+}
+         END --GRID
+      END --GROUP
+   END --VBOX
+END --LAYOUT
+
+ATTRIBUTES
+
+   -- Grid Fields --
+   EDIT fld001 = formonly.firstName, SCROLL;
+   EDIT fld002 = formonly.lastName, SCROLL;
+   DATEEDIT fld003 = formonly.birthDate TYPE DATE;
+   EDIT fld004 = formonly.emailAddress;
+   EDIT fld005 = formonly.phoneNumber, STYLE="phone";
+
+END --ATTRIBUTES
+
+INSTRUCTIONS
+
+   SCREEN RECORD s_grid (formonly.firstName THRU formonly.phoneNumber);
+
+END --INSTRUCTIONS

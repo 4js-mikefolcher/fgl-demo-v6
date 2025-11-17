@@ -1,0 +1,73 @@
+TOOLBAR
+        ITEM do_save  (TEXT="Save", IMAGE="disk")
+        SEPARATOR
+        AUTOITEMS (CONTENT=ACTIONS)
+        SEPARATOR
+        ITEM exit (TEXT="Exit", IMAGE="exit")
+        SEPARATOR
+END --TOOLBAR
+
+LAYOUT (TEXT="Main Form", STYLE="main2")
+   VBOX
+      GROUP (TEXT="Program List")
+         TABLE (DOUBLECLICK=run_pgm, WANTFIXEDPAGESIZE)
+{
+[col001       |col002                        |col003        |col004       |col005      |col006    ]
+[col001       |col002                        |col003        |col004       |col005      |col006    ]
+[col001       |col002                        |col003        |col004       |col005      |col006    ]
+[col001       |col002                        |col003        |col004       |col005      |col006    ]
+[col001       |col002                        |col003        |col004       |col005      |col006    ]
+}
+         END --TABLE
+      END --GROUP
+      GROUP (TEXT="Current Program")
+         GRID
+{
+["Program Name: "       ][fld001                        ]
+["Program Description: "][fld002                        ]
+                         [                              ]
+                         [                              ]
+                         [                              ]
+["Executable: "         ][fld003                        ]
+["Arguments: "          ][fld004                        ]
+["Run without Waiting: "][fld005]
+["Program Icon: "       ][fld006                        ]
+                         [img001                        ]
+                         [                              ]
+                         [                              ]
+                         [                              ]
+                         [                              ]
+                         [                              ]
+}
+         END --GRID
+      END --GROUP
+
+END --LAYOUT
+
+ATTRIBUTES
+
+   -- Table Columns --
+   EDIT col001 = formonly.program_name, SCROLL, TITLE="Program Name";
+   EDIT col002 = formonly.program_desc, SCROLL, TITLE="Program Description";
+   EDIT col003 = formonly.fgl_executable, SCROLL, TITLE="Executable";
+   EDIT col004 = formonly.program_args, SCROLL, TITLE="Program Arguments";
+   EDIT col005 = formonly.run_wo_waiting, SCROLL, TITLE="Run w/o Waiting";
+   IMAGE col006 = formonly.program_icon, TITLE="Program Icon";
+
+   -- Grid Fields --
+   EDIT fld001 = formonly.programName, SCROLL, STRETCH=X;
+   TEXTEDIT fld002 = formonly.programDesc, STRETCH=BOTH;
+   BUTTONEDIT fld003 = formonly.fglExecutable, ACTION=zoom, IMAGE="mag";
+   EDIT fld004 = formonly.programArgs, STRETCH=X;
+   CHECKBOX fld005 = formonly.runWithoutWaiting,TITLE="", VALUECHECKED="Yes", VALUEUNCHECKED="No";
+   BUTTONEDIT fld006 = formonly.programIcon, ACTION=zoom, IMAGE="mag";
+   IMAGE img001 = formonly.icon, AUTOSCALE, SIZEPOLICY=FIXED, STRETCH=BOTH, WIDTH=250 PIXELS, HEIGHT=250 PIXELS;
+
+END --ATTRIBUTES
+
+INSTRUCTIONS
+
+   SCREEN RECORD s_table (formonly.program_name THRU formonly.program_icon);
+   SCREEN RECORD s_grid (formonly.programName THRU formonly.icon);
+
+END --INSTRUCTIONS

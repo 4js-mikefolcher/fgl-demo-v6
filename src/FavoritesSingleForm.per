@@ -1,0 +1,30 @@
+LAYOUT(TEXT="Favorites", STYLE="dialog")
+   VBOX
+      GROUP (TEXT="Personal Favorites")
+         GRID
+{
+["First Name: "     ][fld001            ]
+["Last Name: "      ][fld002            ]
+["Favorite Colors: "][fld003                               ]
+["Favorite Foods: " ][fld004                               ]
+}
+         END --GRID
+      END --GROUP
+   END --VBOX
+END --LAYOUT
+
+ATTRIBUTES
+
+   -- Grid Fields --
+   EDIT fld001 = formonly.firstName, SCROLL;
+   EDIT fld002 = formonly.lastName, SCROLL;
+   EDIT fld003 = formonly.colors, SCROLL, COMPLETER, STYLE="tagEdit";
+   EDIT fld004 = formonly.foods, SCROLL, STYLE="tagEditWithCreate";
+
+END --ATTRIBUTES
+
+INSTRUCTIONS
+
+   SCREEN RECORD s_grid (formonly.firstName THRU formonly.foods);
+
+END --INSTRUCTIONS
