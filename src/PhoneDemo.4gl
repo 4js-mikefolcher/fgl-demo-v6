@@ -75,7 +75,7 @@ PRIVATE FUNCTION uiController() RETURNS ()
             ERROR "Contacts failed to save!"
          END IF
 
-      ON ACTION CANCEL
+      ON ACTION CLOSE
          EXIT DISPLAY
 
       ON ACTION EXIT

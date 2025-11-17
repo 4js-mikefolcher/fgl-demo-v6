@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="ANSI_X3.4-1968"?>
+<StartMenu text="Template">
+  <StartMenuGroup text="Programs">
+    <StartMenuCommand text="Phone Number Demo" exec="fglrun PhoneDemo" image="fa-phone-square" />
+    <StartMenuCommand text="Tag Edit Demo" exec="fglrun FavoritesDemo" image="fa-heart" />
+    <StartMenuCommand text="Multi-Window Demo" exec="fglrun MultiWindowDemo" image="fa-clone" />
+    <StartMenuCommand text="Excel Demo" exec="fglrun ExcelDemo" image="fa-file-excel-o" />
+  </StartMenuGroup>
+</StartMenu>

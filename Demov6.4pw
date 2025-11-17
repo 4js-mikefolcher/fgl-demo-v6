@@ -96,6 +96,7 @@
     <Library binaryName="MainContainer" id="386480052" label="MainContainer">
       <Configuration id="1926154060" label="MainContainer"/>
       <File filePath="src/MainContainer.4gl"/>
+      <File filePath="resource/MainContainer.4sm"/>
       <File filePath="src/MainForm.per"/>
     </Library>
     <Library binaryName="MultiWindowDemo" id="-425225952" label="MultiWindowDemo">

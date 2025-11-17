@@ -29,7 +29,7 @@ PRIVATE FUNCTION uiController(windowCount INTEGER, windowStyle STRING) RETURNS (
                CALL dialog.setActionActive("open", FALSE)
             END IF
 
-         ON ACTION CANCEL
+         ON ACTION CLOSE
             LET int_flag = TRUE
             EXIT INPUT
 

@@ -1,3 +1,5 @@
+IMPORT os
+
 IMPORT FGL ProgramInit
 IMPORT FGL ProgramMgr
 
@@ -6,6 +8,9 @@ MAIN
    CALL ProgramInit.initLogging()
    CALL ProgramInit.initUI()
    CALL ProgramInit.initApp(ProgramMgr.getAppInfo())
+
+
+   CALL ui.Interface.loadStartMenu(SFMT("..%1resource%1MainContainer.4sm", os.Path.separator()))
 
    OPEN WINDOW mainWindow WITH FORM "MainForm"
 
@@ -38,6 +43,9 @@ PRIVATE FUNCTION uiController() RETURNS ()
       ON ACTION EXIT
          EXIT DISPLAY
 
+      ON ACTION CLOSE
+         EXIT DISPLAY
+
       ON ACTION run_pgm
          VAR idx = arr_curr()
          CALL runProgram(programList[idx])
@@ -64,6 +72,7 @@ END FUNCTION #displayProgram
 PRIVATE FUNCTION runProgram(programRec TProgramRec) RETURNS ()
 
    VAR runCommand = "fglrun %1 %2"
+   #DISPLAY SFMT(runCommand, programRec.fglExecutable, programRec.programArgs)
    IF programRec.runWithoutWaiting == "Yes" THEN
       RUN SFMT(runCommand, programRec.fglExecutable, programRec.programArgs) WITHOUT WAITING
    ELSE

@@ -47,6 +47,9 @@ PRIVATE FUNCTION excelTable() RETURNS ()
 		ON ACTION CANCEL
 			EXIT DISPLAY
 
+      ON ACTION CLOSE
+			EXIT DISPLAY
+
 		ON ACTION export_to_excel ATTRIBUTES(TEXT="Export to Excel", IMAGE="fa-file-excel-o")
 			VAR filename = tableExcelExport("s_table", util.JSONArray.fromFGL(dataList))
 			CALL displayFile(filename)

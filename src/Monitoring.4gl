@@ -10,7 +10,6 @@ PRIVATE DEFINE formCounter prometheus.Counter
 PRIVATE CONSTANT cFormGauge = "FORM_GUAGE"
 PRIVATE DEFINE formGauge prometheus.Gauge
 
-
 PRIVATE DEFINE sessionMonitorFlag BOOLEAN = NULL
 PRIVATE FUNCTION isMonitoring() RETURNS (BOOLEAN)
 
