@@ -8,6 +8,7 @@
 *.4pdb
 .gst
 *.sch
+*.zip
 
 #Directories
 bin/
